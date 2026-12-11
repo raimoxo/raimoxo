@@ -3,7 +3,7 @@
 🛰️ Co-Founder & CEO at Aerion  
 🎨 Creative Director & CTO at POOF Solutions  
 🎯 Business IT MSc at TalTech  
-🎓 Software Development Lecturer at TLÜ
+🎓 AI & Software Development Lecturer at TLÜ
 
 [![POOF Solutions: AI agents, SaaS, apps and automation](assets/poof.png)](https://poof.rocks/?utm_source=github&utm_medium=profile)
 [![Aerion: autonomous drone network for cities](assets/aerion.png)](https://aerion.ee)
