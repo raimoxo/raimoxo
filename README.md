@@ -1,9 +1,9 @@
-[![POOF: Think · Design · Solve. Based in Tallinn, Estonia.](assets/banner.png)](https://poof.rocks/?utm_source=github&utm_medium=profile)
+[![POOF: Problem in, product out. Based in Tallinn, Estonia.](assets/banner.png)](https://poof.rocks/?utm_source=github&utm_medium=profile)
 
 **Venture sprints & CTO on demand. Problem to working product, fast.**
 
 🛰️ Co-Founder & CEO at Aerion  
-🎨 Creative Director & CTO at POOF Solutions  
+🎨 Creative Director & CTO at POOF  
 🎯 Business IT MSc at TalTech  
 🎓 AI & Software Development Lecturer at TLÜ
 
