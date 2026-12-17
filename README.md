@@ -1,4 +1,4 @@
-[![POOF Solutions: AI agents, SaaS, apps & automation. Built fast. Based in Tallinn.](assets/banner.png)](https://poof.rocks/?utm_source=github&utm_medium=profile)
+[![POOF: Think · Design · Solve. Venture sprints & CTO on demand. Problem to working product, fast. Based in Tallinn, Estonia.](assets/banner.png)](https://poof.rocks/?utm_source=github&utm_medium=profile)
 
 🛰️ Co-Founder & CEO at Aerion  
 🎨 Creative Director & CTO at POOF Solutions  
