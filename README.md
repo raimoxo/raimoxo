@@ -1,4 +1,4 @@
-[![Hi, I'm Raimo: Creative Director & CTO, Tallinn](assets/banner.png)](https://raimoxo.com/?utm_source=github&utm_medium=profile)
+[![POOF Solutions: AI agents, SaaS, apps & automation. Built fast. Based in Tallinn.](assets/banner.png)](https://poof.rocks/?utm_source=github&utm_medium=profile)
 
 🛰️ Co-Founder & CEO at Aerion  
 🎨 Creative Director & CTO at POOF Solutions  
