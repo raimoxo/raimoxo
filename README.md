@@ -1,6 +1,6 @@
 [![POOF: Problem in, product out. Based in Tallinn, Estonia.](assets/banner.png)](https://poof.rocks/?utm_source=github&utm_medium=profile)
 
-**Venture sprints & CTO on demand. Problem to working product, fast.**
+**I get sh\*t done.** Venture sprints & CTO on demand. Problem to working product, fast.
 
 🛰️ Co-Founder & CEO at Aerion  
 🎨 Creative Director & CTO at POOF  
