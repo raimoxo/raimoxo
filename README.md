@@ -2,6 +2,7 @@
 
 Venture sprints & CTO on demand. Problem to working product, fast.
 
+🔥 I get sh\*t done.  
 🛰️ Co-Founder & CEO at Aerion  
 🎨 Creative Director & CTO at POOF  
 🎯 Business IT MSc at TalTech  
